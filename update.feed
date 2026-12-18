@@ -1,10 +1,11 @@
-SIG:Ifm+zCmukWNHzoM1TkXUqdkt3KA/X3tn+hOaRq1zRvp08F+nhmE7+Ld3gVnotuF0seGc3gcZswift/FPwqLnMIYlhcZReFBjB/qMGbnV36ZvT+lOK+PN1Y4D//ojq4F2eMgb0Lgi4+C1bZIzWF5lWlnP83USwjskU4c0vshljarhJmd58U7HZ2kVF8Y0NsOuLt57yQp4ZvaDotODgYhEEHjsdax/hU1WRm6R/q3C44t275eeY21BhAAgUSpnNdoy1HNrnStugopq/uQeocqrLyPIlcs/BTLFL1NWIi0SKNuomffKE6rn/v+/TNmT9TZFdruR/Bdf8K66wKgEyqKXqg==
+SIG:eelqAeXURkKb35/G50bKs1fw+zzAKQN46uwKzJSesOytbLt8qDvLvdEKHKcidISgZQwhRCQvU6nKrEUAL54luKB0EwBUJhBl94bBAXKz7dS938DIY5yPWqMTwiIfm8eOdBWGBF9t4SrAofUi5Y2a5lA7b4SL1PdZ4oqp0zOJTmZN0l4e3ra+nvBC8W+WRLvROQRWq3iM4YYCLILzqoCD0I5YlEkgi3J0r6jcomNk54c01Aw3D37LSXENZ0Uf6i81iM7MZ0bwbEskB5roKV02qEM7Fz9QM/Ra+IDCIAQrXmfmJD5Vh4UePTT6ZeJUX+Y+XnZSZQqF/7/kU8No0eKLLw==
 product=DOORCDM1
-version=2026.12.18
-published=2026-12-18 21:36
-zip=DoorCDM_update_2026.12.18.zip
-zipsha=8669bd973817697ec645c2aecd46522309e30678d2b20fd8eb73c266697b4889
-exesha=17cea7617aaa571ee5d72f7f9535face4e3ad9ef5922ff5bb38f7d4f3603d972
+version=2026.12.18b
+published=2026-12-18 22:49
+zip=DoorCDM_update_2026.12.18b.zip
+zipsha=6227a9cdd5732ac5b7e3585fa6611109f6570a85ba7a8b196f703e80d020871c
+exesha=5f2ae052eb78c65fb767651ca988292f6f862e4a36dbcbcd9d82c8f26d1a6ffc
+built=2026-12-18 19:43:00
 source=https://raw.githubusercontent.com/alitalliea/doorcdm-updates/main
-notes=أول نسخة على نظام التحديث التلقائي: فحص البراين، عداد البراين، البقايا، مقارنة النست، ورقة الشغل لكل لوح.
+notes=مخزن الألواح والـ PVC (ينخصم ويا النست والكبس)، التسعير بالدينار أو الدولار، أكواد الألوان بالطلبيات، الطرازات المفضلة، ورقم الأداة من إعداداتها.
 revoked=
