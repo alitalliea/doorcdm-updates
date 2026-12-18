@@ -1,11 +1,11 @@
-SIG:eelqAeXURkKb35/G50bKs1fw+zzAKQN46uwKzJSesOytbLt8qDvLvdEKHKcidISgZQwhRCQvU6nKrEUAL54luKB0EwBUJhBl94bBAXKz7dS938DIY5yPWqMTwiIfm8eOdBWGBF9t4SrAofUi5Y2a5lA7b4SL1PdZ4oqp0zOJTmZN0l4e3ra+nvBC8W+WRLvROQRWq3iM4YYCLILzqoCD0I5YlEkgi3J0r6jcomNk54c01Aw3D37LSXENZ0Uf6i81iM7MZ0bwbEskB5roKV02qEM7Fz9QM/Ra+IDCIAQrXmfmJD5Vh4UePTT6ZeJUX+Y+XnZSZQqF/7/kU8No0eKLLw==
-product=DOORCDM1
-version=2026.12.18b
-published=2026-12-18 22:49
-zip=DoorCDM_update_2026.12.18b.zip
-zipsha=6227a9cdd5732ac5b7e3585fa6611109f6570a85ba7a8b196f703e80d020871c
-exesha=5f2ae052eb78c65fb767651ca988292f6f862e4a36dbcbcd9d82c8f26d1a6ffc
-built=2026-12-18 19:43:00
+SIG:Z1A18RbFVyZqDhKu4Bi4U/HxJ6sZf0r9beLlomBNscVtRPf1kVqu5FZe/ApZ5ajdL0KePHYaPGU4tJ/8AK+1F/aqd6INPdE4c8LSqKbdc3y+wC9ikD4HpqP0p4sLV7kywZILs1UDenJZKmGMWh3wX+fGHH+rSlwBIBg6Kt3B3mgRNbOzDjiyrMituTWjkaW7FUUS34OYMhLGhQdUDGBruVtuT8HNokdnRV2qnNbUAAVGypvwzXji8IlhLCWvQcIrkIr/BCXOa4tCZpJ8VEOBtkxft9LyO+h3DiXyzPEL5JD39kI9927lyrVyCqzeBCpBOClmY4QDAHPVnxKAyRLMVw==
+product=USTADOOR1
+version=2026.12.19
+published=2026-12-19 01:44
+zip=UstaDoor_update_2026.12.19.zip
+zipsha=0839c180b8bf65e9fa139d2fd0395f521e6ae4ef3238d12327ec94b643b942f0
+exesha=e14ab5b5ff2030f23cd75c01720deb8f280a44df5d7624d9fe6e5a5b7b88e90e
+built=2026-12-18 22:17:29
 source=https://raw.githubusercontent.com/alitalliea/doorcdm-updates/main
-notes=مخزن الألواح والـ PVC (ينخصم ويا النست والكبس)، التسعير بالدينار أو الدولار، أكواد الألوان بالطلبيات، الطرازات المفضلة، ورقم الأداة من إعداداتها.
+notes=الاسم الجديد USTA DOOR – أسطة وشكل جديد بقائمة جانبية وبطاقات\nلغة كردية (سۆرانی)\nزر «المظهر»: فاتح مريح للعين، وضع ليلي، وحجم الخط\nاللون بالطلبية قائمة من ألوان المخزن، وأعمدة جدول الأبواب أوضح\nتصليح عرض السعر بالدولار\nتنبيه إذا ألفاكام مفتوح أو نوع الباب ما بيه مسارات أدوات
 revoked=
